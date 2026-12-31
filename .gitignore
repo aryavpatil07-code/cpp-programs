@@ -1,0 +1,12 @@
+# Compiled programs
+*.exe
+*.out
+*.o
+*.obj
+hello
+build/
+
+# Editor files
+.vscode/
+.idea/
+.DS_Store
